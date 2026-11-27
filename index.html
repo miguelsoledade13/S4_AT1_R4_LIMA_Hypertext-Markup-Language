@@ -1,0 +1,378 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+        content="PixelGear eSports Store - Monte seu PC Gamer e encontre os melhores equipamentos para jogos.">
+
+    <title>PixelGear | eSports Store</title>
+
+    <!-- Conexão com o Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800&family=Roboto:wght@300;400;500;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Arquivo externo de estilos CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- CABEÇALHO E MENU DE NAVEGAÇÃO -->
+    <header class="cabecalho">
+
+        <div class="logo">
+            PIXEL<span>GEAR</span>
+        </div>
+
+        <nav aria-label="Menu principal">
+            <ul class="menu">
+                <li><a href="#inicio">Início</a></li>
+                <li><a href="#produtos">Produtos</a></li>
+                <li><a href="#montagem">Monte seu PC</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+
+    </header>
+
+    <main>
+
+        <!-- SEÇÃO PRINCIPAL DA LOJA -->
+        <section id="inicio" class="banner">
+
+            <div class="banner-conteudo">
+
+                <p class="destaque">LEVEL UP YOUR GAME</p>
+
+                <h1>SEU SETUP.<br>
+                    SUAS REGRAS.</h1>
+
+                <p>
+                    Equipamentos de alta performance para quem nasceu
+                    para dominar o universo gamer.
+                </p>
+
+                <a href="#produtos" class="botao">
+                    EXPLORAR PRODUTOS
+                </a>
+
+            </div>
+
+        </section>
+
+        <!-- SEÇÃO DE PRODUTOS -->
+        <section id="produtos" class="produtos">
+
+            <h2>NOSSOS PRODUTOS</h2>
+
+            <p class="subtitulo">
+                Tecnologia e desempenho para elevar seu nível.
+            </p>
+
+            <div class="grade-produtos">
+
+                <article class="produto">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1593640408182-31c70c8268f5?w=700"
+                        alt="Computador gamer com iluminação RGB">
+
+                    <h3>PC Gamer Pro</h3>
+
+                    <p>Alto desempenho para jogos de última geração.</p>
+
+                    <strong>R$ 5.499,90</strong>
+
+                </article>
+
+                <article class="produto">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1615663245857-ac93bb7c39e7?w=700"
+                        alt="Mouse gamer utilizado para jogos">
+
+                    <h3>Mouse Gamer RGB</h3>
+
+                    <p>Precisão, velocidade e conforto.</p>
+
+                    <strong>R$ 249,90</strong>
+
+                </article>
+
+                <article class="produto">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1595225476474-87563907a212?w=700"
+                        alt="Teclado mecânico gamer iluminado">
+
+                    <h3>Teclado Mecânico</h3>
+
+                    <p>Resposta rápida e iluminação personalizada.</p>
+
+                    <strong>R$ 399,90</strong>
+
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- FORMULÁRIO PARA PERSONALIZAÇÃO DO PC GAMER -->
+        <section id="montagem" class="montagem">
+
+            <h2>MONTE SEU PC GAMER</h2>
+
+            <p class="subtitulo">
+                Personalize seu equipamento e solicite um orçamento!
+            </p>
+
+            <form id="formulario" enctype="multipart/form-data">
+
+                <!-- FIELDSET PARA DADOS DO CLIENTE -->
+                <fieldset>
+
+                    <legend>Dados do cliente</legend>
+
+                    <label for="nome">Nome completo:</label>
+
+                    <input
+                        type="text"
+                        id="nome"
+                        name="nome"
+                        placeholder="Digite seu nome"
+                        autocomplete="name"
+                        required>
+
+                    <label for="email">E-mail:</label>
+
+                    <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        placeholder="seuemail@email.com"
+                        autocomplete="email"
+                        required>
+
+                    <label for="telefone">Telefone:</label>
+
+                    <input
+                        type="tel"
+                        id="telefone"
+                        name="telefone"
+                        placeholder="(00) 00000-0000"
+                        autocomplete="tel">
+
+                </fieldset>
+
+                <!-- FIELDSET PARA ESCOLHA DOS COMPONENTES -->
+                <fieldset>
+
+                    <legend>Escolha seu equipamento</legend>
+
+                    <label for="processador">Processador:</label>
+
+                    <select id="processador" name="processador" required>
+
+                        <option value="">Selecione uma opção</option>
+                        <option value="Intel Core i5">Intel Core i5</option>
+                        <option value="Intel Core i7">Intel Core i7</option>
+                        <option value="AMD Ryzen 5">AMD Ryzen 5</option>
+                        <option value="AMD Ryzen 7">AMD Ryzen 7</option>
+
+                    </select>
+
+                    <label for="placa">Placa de vídeo:</label>
+
+                    <select id="placa" name="placa" required>
+
+                        <option value="">Selecione uma opção</option>
+                        <option value="RTX 4060">NVIDIA RTX 4060</option>
+                        <option value="RTX 4070">NVIDIA RTX 4070</option>
+                        <option value="RTX 4080">NVIDIA RTX 4080</option>
+                        <option value="RX 7600">AMD Radeon RX 7600</option>
+
+                    </select>
+
+                </fieldset>
+
+                <!-- FIELDSET COM OPÇÕES RADIO -->
+                <fieldset>
+
+                    <legend>Qual seu orçamento?</legend>
+
+                    <label>
+                        <input
+                            type="radio"
+                            name="orcamento"
+                            value="Até R$ 3.000"
+                            required>
+                        Até R$ 3.000
+                    </label>
+
+                    <label>
+                        <input
+                            type="radio"
+                            name="orcamento"
+                            value="R$ 3.000 a R$ 5.000">
+                        R$ 3.000 a R$ 5.000
+                    </label>
+
+                    <label>
+                        <input
+                            type="radio"
+                            name="orcamento"
+                            value="R$ 5.000 a R$ 8.000">
+                        R$ 5.000 a R$ 8.000
+                    </label>
+
+                    <label>
+                        <input
+                            type="radio"
+                            name="orcamento"
+                            value="Acima de R$ 8.000">
+                        Acima de R$ 8.000
+                    </label>
+
+                </fieldset>
+
+                <!-- FIELDSET COM CHECKBOX -->
+                <fieldset>
+
+                    <legend>Adicionais do seu setup</legend>
+
+                    <label>
+                        <input
+                            type="checkbox"
+                            name="adicionais"
+                            value="Monitor Gamer">
+                        Monitor Gamer
+                    </label>
+
+                    <label>
+                        <input
+                            type="checkbox"
+                            name="adicionais"
+                            value="Teclado Mecânico">
+                        Teclado Mecânico
+                    </label>
+
+                    <label>
+                        <input
+                            type="checkbox"
+                            name="adicionais"
+                            value="Mouse RGB">
+                        Mouse RGB
+                    </label>
+
+                    <label>
+                        <input
+                            type="checkbox"
+                            name="adicionais"
+                            value="Headset Gamer">
+                        Headset Gamer
+                    </label>
+
+                </fieldset>
+
+                <!-- TEXTAREA PARA PERSONALIZAÇÃO E DÚVIDAS -->
+                <fieldset>
+
+                    <legend>Personalize seu projeto</legend>
+
+                    <label for="mensagem">
+                        Descreva como deseja seu PC Gamer ou envie suas dúvidas:
+                    </label>
+
+                    <textarea
+                        id="mensagem"
+                        name="mensagem"
+                        rows="6"
+                        placeholder="Exemplo: Quero um PC com iluminação RGB, gabinete branco e desempenho para jogos competitivos..."></textarea>
+
+                </fieldset>
+
+                <!-- CAMPO PARA SELEÇÃO DE ARQUIVOS -->
+                <fieldset>
+
+                    <legend>Envie referências do seu setup</legend>
+
+                    <label for="arquivo">Selecionar imagens ou arquivos:</label>
+
+                    <input
+                        type="file"
+                        id="arquivo"
+                        name="arquivo"
+                        accept="image/*,.pdf">
+
+                    <small>
+                        Selecione uma imagem ou arquivo PDF como referência.
+                    </small>
+
+                </fieldset>
+
+                <!-- BOTÕES DE AÇÃO DO FORMULÁRIO -->
+                <div class="botoes-formulario">
+
+                    <button type="submit" class="botao">
+                        SOLICITAR ORÇAMENTO
+                    </button>
+
+                    <button type="reset" class="botao-reset">
+                        LIMPAR FORMULÁRIO
+                    </button>
+
+                </div>
+
+                <p id="retorno" aria-live="polite"></p>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <!-- RODAPÉ -->
+    <footer id="contato">
+
+        <h2>PIXELGEAR ESPORTS STORE</h2>
+
+        <p>Seu próximo nível começa aqui.</p>
+
+        <p>&copy; 2026 PixelGear. Todos os direitos reservados.</p>
+
+    </footer>
+
+    <!-- SCRIPT PARA DEMONSTRAÇÃO DO PEDIDO DE ORÇAMENTO -->
+    <script>
+        const formulario = document.getElementById("formulario");
+        const retorno = document.getElementById("retorno");
+
+        formulario.addEventListener("submit", function(event) {
+
+            event.preventDefault();
+
+            if (!formulario.reportValidity()) {
+                return;
+            }
+
+            retorno.textContent =
+                "Formulário preenchido com sucesso! " +
+                "Esta demonstração não envia os dados para um servidor. " +
+                "Configure um serviço de backend para receber os pedidos e arquivos.";
+
+        });
+
+        formulario.addEventListener("reset", function() {
+            retorno.textContent = "";
+        });
+    </script>
+
+</body>
+</html>
